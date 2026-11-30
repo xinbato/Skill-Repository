@@ -61,6 +61,16 @@
       "content_sha": "fb2365018e65d072ca84d474e064ec5bd657a0f3587d6eff2cf181ca56dadc28",
       "commit_sha": "",
       "last_sync": "2026-11-27T09:31:56.438296+00:00"
+    },
+    "agent-platform-inference": {
+      "skill_name": "agent-platform-inference",
+      "category": "google",
+      "source_repo": "google/skills",
+      "source_path": "skills/cloud/agent-platform-inference",
+      "branch": "main",
+      "content_sha": "894b21bdea1a0a63ee4cabf64e23b5606c499a21f2f07a611db8e0015ae9300b",
+      "commit_sha": "",
+      "last_sync": "2026-11-30T09:37:07.092741+00:00"
     }
   }
 }
