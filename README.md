@@ -228,6 +228,7 @@ Pre-configured slash commands for the development lifecycle:
 | **[`agent-platform-endpoint-management`](skills/google/agent-platform-endpoint-management/)** | Manages Agent Platform serving endpoints. Use when you need to create, list, describe, update, or delete serving endpoints for model deployment on ... | Google Ecosystem | [Explore](skills/google/agent-platform-endpoint-management/SKILL.md) |
 | **[`agent-platform-eval-flywheel`](skills/google/agent-platform-eval-flywheel/)** | Measures and improves the quality of AI models and agents on Google Cloud using the Eval Quality Flywheel methodology. Use when generating syntheti... | Google Ecosystem | [Explore](skills/google/agent-platform-eval-flywheel/SKILL.md) |
 | **[`agent-platform-inference`](skills/google/agent-platform-inference/)** | Connects to and performs inference with Google Cloud Agent Platform GenAI models, including First-Party Gemini models and Third-Party OpenMaaS mode... | Google Ecosystem | [Explore](skills/google/agent-platform-inference/SKILL.md) |
+| **[`agent-platform-migrate-from-ai-studio`](skills/google/agent-platform-migrate-from-ai-studio/)** | Guides agents and users through migrating from Gemini API in Google AI Studio to Gemini Enterprise Agent Platform (formerly Vertex AI). Use this sk... | Google Ecosystem | [Explore](skills/google/agent-platform-migrate-from-ai-studio/SKILL.md) |
 
 ---
 
