@@ -71,6 +71,16 @@
       "content_sha": "894b21bdea1a0a63ee4cabf64e23b5606c499a21f2f07a611db8e0015ae9300b",
       "commit_sha": "",
       "last_sync": "2026-11-30T09:37:07.092741+00:00"
+    },
+    "agent-platform-migrate-from-ai-studio": {
+      "skill_name": "agent-platform-migrate-from-ai-studio",
+      "category": "google",
+      "source_repo": "google/skills",
+      "source_path": "skills/cloud/agent-platform-migrate-from-ai-studio",
+      "branch": "main",
+      "content_sha": "00cfe39e2626e71256ffa8fb8c42afb727236d5cf04e00d66c2e4bb8973a3ecc",
+      "commit_sha": "",
+      "last_sync": "2026-12-02T22:32:48.233011+00:00"
     }
   }
 }
