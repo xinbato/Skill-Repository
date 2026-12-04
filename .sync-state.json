@@ -81,6 +81,16 @@
       "content_sha": "00cfe39e2626e71256ffa8fb8c42afb727236d5cf04e00d66c2e4bb8973a3ecc",
       "commit_sha": "",
       "last_sync": "2026-12-02T22:32:48.233011+00:00"
+    },
+    "agent-platform-model-registry": {
+      "skill_name": "agent-platform-model-registry",
+      "category": "google",
+      "source_repo": "google/skills",
+      "source_path": "skills/cloud/agent-platform-model-registry",
+      "branch": "main",
+      "content_sha": "30e48685049e4c330938e2a8784237dd1a505a51e521ff0246b67d2ef7b4056e",
+      "commit_sha": "",
+      "last_sync": "2026-12-04T13:31:30.425323+00:00"
     }
   }
 }
