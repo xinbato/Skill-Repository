@@ -230,6 +230,7 @@ Pre-configured slash commands for the development lifecycle:
 | **[`agent-platform-inference`](skills/google/agent-platform-inference/)** | Connects to and performs inference with Google Cloud Agent Platform GenAI models, including First-Party Gemini models and Third-Party OpenMaaS mode... | Google Ecosystem | [Explore](skills/google/agent-platform-inference/SKILL.md) |
 | **[`agent-platform-migrate-from-ai-studio`](skills/google/agent-platform-migrate-from-ai-studio/)** | Guides agents and users through migrating from Gemini API in Google AI Studio to Gemini Enterprise Agent Platform (formerly Vertex AI). Use this sk... | Google Ecosystem | [Explore](skills/google/agent-platform-migrate-from-ai-studio/SKILL.md) |
 | **[`agent-platform-model-registry`](skills/google/agent-platform-model-registry/)** | Agent Platform Model Registry Management. Use when you need to upload, list, describe, update, or delete machine learning models (and their version... | Google Ecosystem | [Explore](skills/google/agent-platform-model-registry/SKILL.md) |
+| **[`agent-platform-prompt-management`](skills/google/agent-platform-prompt-management/)** | Manages and orchestrates prompts in Agent Platform. Use when you need to create, list, retrieve, version, or delete managed prompts in Agent Platfo... | Google Ecosystem | [Explore](skills/google/agent-platform-prompt-management/SKILL.md) |
 
 ---
 
