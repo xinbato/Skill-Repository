@@ -91,6 +91,16 @@
       "content_sha": "30e48685049e4c330938e2a8784237dd1a505a51e521ff0246b67d2ef7b4056e",
       "commit_sha": "",
       "last_sync": "2026-12-04T13:31:30.425323+00:00"
+    },
+    "agent-platform-prompt-management": {
+      "skill_name": "agent-platform-prompt-management",
+      "category": "google",
+      "source_repo": "google/skills",
+      "source_path": "skills/cloud/agent-platform-prompt-management",
+      "branch": "main",
+      "content_sha": "2b1daaaa61d88c48800ded0547e793d8f3b3f596fb12e6bb5d106511f3612664",
+      "commit_sha": "",
+      "last_sync": "2026-12-07T09:36:44.217814+00:00"
     }
   }
 }
