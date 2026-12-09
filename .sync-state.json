@@ -101,6 +101,16 @@
       "content_sha": "2b1daaaa61d88c48800ded0547e793d8f3b3f596fb12e6bb5d106511f3612664",
       "commit_sha": "",
       "last_sync": "2026-12-07T09:36:44.217814+00:00"
+    },
+    "agent-platform-rag-engine-management": {
+      "skill_name": "agent-platform-rag-engine-management",
+      "category": "google",
+      "source_repo": "google/skills",
+      "source_path": "skills/cloud/agent-platform-rag-engine-management",
+      "branch": "main",
+      "content_sha": "1ff6094653996b26821dbe963595cd7d890208fd0fa4326a05515b8c74b5a5cb",
+      "commit_sha": "",
+      "last_sync": "2026-12-09T12:29:03.425627+00:00"
     }
   }
 }
