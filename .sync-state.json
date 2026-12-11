@@ -111,6 +111,16 @@
       "content_sha": "1ff6094653996b26821dbe963595cd7d890208fd0fa4326a05515b8c74b5a5cb",
       "commit_sha": "",
       "last_sync": "2026-12-09T12:29:03.425627+00:00"
+    },
+    "agent-platform-skill-registry": {
+      "skill_name": "agent-platform-skill-registry",
+      "category": "google",
+      "source_repo": "google/skills",
+      "source_path": "skills/cloud/agent-platform-skill-registry",
+      "branch": "main",
+      "content_sha": "26ee23b4835f1cf278b5d5a6c36ba13eb54bdae176302cb65a3eb6887e1a4899",
+      "commit_sha": "",
+      "last_sync": "2026-12-11T16:12:30.737389+00:00"
     }
   }
 }
