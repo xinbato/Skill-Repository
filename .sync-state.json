@@ -121,6 +121,16 @@
       "content_sha": "26ee23b4835f1cf278b5d5a6c36ba13eb54bdae176302cb65a3eb6887e1a4899",
       "commit_sha": "",
       "last_sync": "2026-12-11T16:12:30.737389+00:00"
+    },
+    "finding-google-skills": {
+      "skill_name": "finding-google-skills",
+      "category": "google",
+      "source_repo": "google/skills",
+      "source_path": "skills/developers/finding-google-skills",
+      "branch": "main",
+      "content_sha": "63b48cecbb450c412d79c5f1f827dbbb3ec33fd2bca07cc05f3fbaec1215bf6c",
+      "commit_sha": "",
+      "last_sync": "2026-12-14T15:25:16.473513+00:00"
     }
   }
 }
