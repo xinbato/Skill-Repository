@@ -234,6 +234,7 @@ Pre-configured slash commands for the development lifecycle:
 | **[`agent-platform-rag-engine-management`](skills/google/agent-platform-rag-engine-management/)** | Manage and query Agent Platform RAG Engine Corpora and retrieve grounded contexts using the Google GenAI SDK. Use when listing RAG corpora or files... | Google Ecosystem | [Explore](skills/google/agent-platform-rag-engine-management/SKILL.md) |
 | **[`agent-platform-skill-registry`](skills/google/agent-platform-skill-registry/)** | Interact with the Gemini Enterprise Agent Platform Skill Registry to create and search for available skills. Use this skill to enable agents to reg... | Google Ecosystem | [Explore](skills/google/agent-platform-skill-registry/SKILL.md) |
 | **[`finding-google-skills`](skills/google/finding-google-skills/)** | Google platform decision and setup guidance, loaded on demand from Google's skill catalog. Use when a developer is choosing or setting up part of t... | Google Ecosystem | [Explore](skills/google/finding-google-skills/SKILL.md) |
+| **[`gerrit-code-review`](skills/google/gerrit-code-review/)** | Reads and manages Gerrit code reviews over the HTTPS REST API: change metadata and diffs, inline comments and drafts, reviewers and CCs, labels and... | Google Ecosystem | [Explore](skills/google/gerrit-code-review/SKILL.md) |
 
 ---
 
