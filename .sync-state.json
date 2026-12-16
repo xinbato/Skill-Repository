@@ -131,6 +131,16 @@
       "content_sha": "63b48cecbb450c412d79c5f1f827dbbb3ec33fd2bca07cc05f3fbaec1215bf6c",
       "commit_sha": "",
       "last_sync": "2026-12-14T15:25:16.473513+00:00"
+    },
+    "gerrit-code-review": {
+      "skill_name": "gerrit-code-review",
+      "category": "google",
+      "source_repo": "google/skills",
+      "source_path": "skills/developers/gerrit-code-review",
+      "branch": "main",
+      "content_sha": "425ac15ac6718b36179135c73cad007a2f1b174fa5fb713c8b5b9ae6d570dbaf",
+      "commit_sha": "",
+      "last_sync": "2026-12-16T12:09:58.291349+00:00"
     }
   }
 }
