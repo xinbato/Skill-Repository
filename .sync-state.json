@@ -141,6 +141,16 @@
       "content_sha": "425ac15ac6718b36179135c73cad007a2f1b174fa5fb713c8b5b9ae6d570dbaf",
       "commit_sha": "",
       "last_sync": "2026-12-16T12:09:58.291349+00:00"
+    },
+    "migrate-to-rust": {
+      "skill_name": "migrate-to-rust",
+      "category": "google",
+      "source_repo": "google/skills",
+      "source_path": "skills/developers/migrate-to-rust",
+      "branch": "main",
+      "content_sha": "fff40cb956d783bb2a82a65d85655eb206fd2cd04a7f5dfb66e399d574900b23",
+      "commit_sha": "",
+      "last_sync": "2026-12-18T06:22:00.636100+00:00"
     }
   }
 }
