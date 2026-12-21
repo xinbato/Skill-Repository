@@ -151,6 +151,16 @@
       "content_sha": "fff40cb956d783bb2a82a65d85655eb206fd2cd04a7f5dfb66e399d574900b23",
       "commit_sha": "",
       "last_sync": "2026-12-18T06:22:00.636100+00:00"
+    },
+    "retrieving-developer-knowledge": {
+      "skill_name": "retrieving-developer-knowledge",
+      "category": "google",
+      "source_repo": "google/skills",
+      "source_path": "skills/developers/retrieving-developer-knowledge",
+      "branch": "main",
+      "content_sha": "a238b16d0e25401a4ef6228b52d75da7dc0f502865895dbedfc215b16738a5d5",
+      "commit_sha": "",
+      "last_sync": "2026-12-21T07:00:13.017726+00:00"
     }
   }
 }

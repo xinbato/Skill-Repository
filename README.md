@@ -236,6 +236,7 @@ Pre-configured slash commands for the development lifecycle:
 | **[`finding-google-skills`](skills/google/finding-google-skills/)** | Google platform decision and setup guidance, loaded on demand from Google's skill catalog. Use when a developer is choosing or setting up part of t... | Google Ecosystem | [Explore](skills/google/finding-google-skills/SKILL.md) |
 | **[`gerrit-code-review`](skills/google/gerrit-code-review/)** | Reads and manages Gerrit code reviews over the HTTPS REST API: change metadata and diffs, inline comments and drafts, reviewers and CCs, labels and... | Google Ecosystem | [Explore](skills/google/gerrit-code-review/SKILL.md) |
 | **[`migrate-to-rust`](skills/google/migrate-to-rust/)** | Clones, analyzes, plans, and migrates legacy codebases (C++, Fortran, Java, Python, C, Shell) from a GitHub URL or local directory to a modern, hig... | Google Ecosystem | [Explore](skills/google/migrate-to-rust/SKILL.md) |
+| **[`retrieving-developer-knowledge`](skills/google/retrieving-developer-knowledge/)** | Searches, retrieves, and synthesizes official Google developer documentation across Google Cloud, AI/Gemini, Android, Chrome, Web, Flutter, Go, Fir... | Google Ecosystem | [Explore](skills/google/retrieving-developer-knowledge/SKILL.md) |
 
 ---
 
