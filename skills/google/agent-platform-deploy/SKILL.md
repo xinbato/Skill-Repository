@@ -3,7 +3,8 @@ name: agent-platform-deploy
 description: "Deploy open models or custom weights from Model Garden to Agent Platform endpoints, check the status of an in-progress deployment operation, or clean up resources by undeploying models and deleting endpoints. Use when asked to actively deploy a model, list the Model Garden CATALOG of available models, check if a specific model is deployable (`gcloud ai model-garden models list-deployment-config`), query deployment cost, troubleshoot deployment errors (like quota limits), or undeploy/clean up endpoints. Also use when copying and deploying a 1P Tuned Model. Don't use for pure listing/discovery questions of the form \"is X deployed?\", \"list my endpoints\", or \"which regions have models running?\" — for those use `agent-platform-endpoint-management`. Don't use for running model evaluations (use `agent-platform-eval-flywheel` skill)."
 license: MIT
 metadata:
-  version: 1.0.6
+  version: 1.0.7
+  publisher: google
   category: AiAndMachineLearning
 ---
 
@@ -197,7 +198,7 @@ gcloud ai model-garden models list-deployment-config \
 >
 >     -   Fall back to
 >         [Agent Platform prediction pricing](https://cloud.google.com/products/gemini-enterprise-agent-platform/pricing?hl=en#prediction-and-explanation)
-> if no source above produced a
+>         if no source above produced a
 >         number. Read the accelerator + hourly rate directly off that page and
 >         cite the URL in the estimate you present to the user.
 >
@@ -397,7 +398,6 @@ if [ -z "$ENDPOINT_URL" ]; then
 fi
 
 echo "Sending prediction request to $ENDPOINT_URL..."
-
 curl -X POST \
   -H "Authorization: Bearer $(gcloud auth print-access-token)" \
   -H "Content-Type: application/json" \
@@ -411,7 +411,6 @@ curl -X POST \
       }
     ]
   }'
-
 ```
 
 ## 5. Undeploying and Cleaning Up

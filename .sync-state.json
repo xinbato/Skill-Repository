@@ -8,9 +8,9 @@
       "source_repo": "google/skills",
       "source_path": "skills/cloud/agent-platform-access-audit",
       "branch": "main",
-      "content_sha": "e876bd6a04c2cf32ec4dc9840b855e76097801adb227a74cfed26744d6b2cdc3",
+      "content_sha": "7a9c3c7564e62893f5a930ef4f45491d50b7d98788d3f39ae6d33e3a75c10b7e",
       "commit_sha": "",
-      "last_sync": "2026-11-20T07:11:49.751230+00:00"
+      "last_sync": "2026-12-23T06:58:02.478057+00:00"
     },
     "agent-platform-alert-configuration": {
       "skill_name": "agent-platform-alert-configuration",
@@ -18,9 +18,9 @@
       "source_repo": "google/skills",
       "source_path": "skills/cloud/agent-platform-alert-configuration",
       "branch": "main",
-      "content_sha": "c28f71de7761667a70bb402a1fd6b2e1af12a680fb0aa4d9ce7cfbcd2b618fd3",
+      "content_sha": "2717f73d39234613c5a32c2a6c875e6eed8f379b062dcc17a9c503e6c4cdc218",
       "commit_sha": "",
-      "last_sync": "2026-11-20T07:55:46.031164+00:00"
+      "last_sync": "2026-12-23T06:58:08.905601+00:00"
     },
     "agent-platform-autorater-customization": {
       "skill_name": "agent-platform-autorater-customization",
@@ -28,9 +28,9 @@
       "source_repo": "google/skills",
       "source_path": "skills/cloud/agent-platform-autorater-customization",
       "branch": "main",
-      "content_sha": "4f4ae5aa3249002bc1e57a36ebe7475759a33be9ef1dfcd3507bd5e115afd0b8",
+      "content_sha": "cffddc2c38e5cf0e317a26dc2e3f1315e1056aef7a9a9f89746dd5d72a196fb2",
       "commit_sha": "",
-      "last_sync": "2026-11-20T08:03:24.415963+00:00"
+      "last_sync": "2026-12-23T06:58:12.536238+00:00"
     },
     "agent-platform-deploy": {
       "skill_name": "agent-platform-deploy",
@@ -38,9 +38,9 @@
       "source_repo": "google/skills",
       "source_path": "skills/cloud/agent-platform-deploy",
       "branch": "main",
-      "content_sha": "1ecb6f6390afce6355aabacb69ea13652e065c3f690bc0c68d64ad4555d1d325",
+      "content_sha": "e84120c9a70779769db6ce6570f86b5e179520d6a94345163cc04aef84c80670",
       "commit_sha": "",
-      "last_sync": "2026-11-23T08:45:20.126835+00:00"
+      "last_sync": "2026-12-23T06:58:15.493013+00:00"
     },
     "agent-platform-endpoint-management": {
       "skill_name": "agent-platform-endpoint-management",
@@ -48,9 +48,9 @@
       "source_repo": "google/skills",
       "source_path": "skills/cloud/agent-platform-endpoint-management",
       "branch": "main",
-      "content_sha": "1df9274b66a1ca787a168cfb07d6693526ed25e82bd685f0047b0dbe02a6ec50",
+      "content_sha": "48e5b7af04ddbcf4dfa18ec9a14bbc75c0c05c38b4490b119bf08ec6ebfa75cc",
       "commit_sha": "",
-      "last_sync": "2026-11-25T09:41:12.138500+00:00"
+      "last_sync": "2026-12-23T06:58:17.352086+00:00"
     },
     "agent-platform-eval-flywheel": {
       "skill_name": "agent-platform-eval-flywheel",
