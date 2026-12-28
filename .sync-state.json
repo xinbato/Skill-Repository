@@ -10,7 +10,7 @@
       "branch": "main",
       "content_sha": "7a9c3c7564e62893f5a930ef4f45491d50b7d98788d3f39ae6d33e3a75c10b7e",
       "commit_sha": "",
-      "last_sync": "2026-12-23T06:58:02.478057+00:00"
+      "last_sync": "2026-12-28T07:52:27.909100+00:00"
     },
     "agent-platform-alert-configuration": {
       "skill_name": "agent-platform-alert-configuration",
@@ -18,9 +18,9 @@
       "source_repo": "google/skills",
       "source_path": "skills/cloud/agent-platform-alert-configuration",
       "branch": "main",
-      "content_sha": "2717f73d39234613c5a32c2a6c875e6eed8f379b062dcc17a9c503e6c4cdc218",
+      "content_sha": "39128d6cb492fe24a575f06749fbd22fb521c93f03d9294cc77c903beab28c3d",
       "commit_sha": "",
-      "last_sync": "2026-12-23T06:58:08.905601+00:00"
+      "last_sync": "2026-12-28T07:52:35.106612+00:00"
     },
     "agent-platform-autorater-customization": {
       "skill_name": "agent-platform-autorater-customization",
@@ -30,7 +30,7 @@
       "branch": "main",
       "content_sha": "cffddc2c38e5cf0e317a26dc2e3f1315e1056aef7a9a9f89746dd5d72a196fb2",
       "commit_sha": "",
-      "last_sync": "2026-12-23T06:58:12.536238+00:00"
+      "last_sync": "2026-12-28T07:52:39.217094+00:00"
     },
     "agent-platform-deploy": {
       "skill_name": "agent-platform-deploy",
@@ -40,7 +40,7 @@
       "branch": "main",
       "content_sha": "e84120c9a70779769db6ce6570f86b5e179520d6a94345163cc04aef84c80670",
       "commit_sha": "",
-      "last_sync": "2026-12-23T06:58:15.493013+00:00"
+      "last_sync": "2026-12-28T07:52:43.104109+00:00"
     },
     "agent-platform-endpoint-management": {
       "skill_name": "agent-platform-endpoint-management",
@@ -50,7 +50,7 @@
       "branch": "main",
       "content_sha": "48e5b7af04ddbcf4dfa18ec9a14bbc75c0c05c38b4490b119bf08ec6ebfa75cc",
       "commit_sha": "",
-      "last_sync": "2026-12-23T06:58:17.352086+00:00"
+      "last_sync": "2026-12-28T07:52:45.245771+00:00"
     },
     "agent-platform-eval-flywheel": {
       "skill_name": "agent-platform-eval-flywheel",

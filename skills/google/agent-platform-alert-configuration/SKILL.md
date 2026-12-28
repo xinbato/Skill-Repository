@@ -4,7 +4,7 @@ description: "Configures best-practice alerting policies for AI agents using Ope
 license: MIT
 allowed-tools: terraform gcloud python
 metadata:
-  version: 1.0.2
+  version: 1.0.3
   publisher: google
   category: AiAndMachineLearning
 ---
