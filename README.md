@@ -237,6 +237,7 @@ Pre-configured slash commands for the development lifecycle:
 | **[`gerrit-code-review`](skills/google/gerrit-code-review/)** | Reads and manages Gerrit code reviews over the HTTPS REST API: change metadata and diffs, inline comments and drafts, reviewers and CCs, labels and... | Google Ecosystem | [Explore](skills/google/gerrit-code-review/SKILL.md) |
 | **[`migrate-to-rust`](skills/google/migrate-to-rust/)** | Clones, analyzes, plans, and migrates legacy codebases (C++, Fortran, Java, Python, C, Shell) from a GitHub URL or local directory to a modern, hig... | Google Ecosystem | [Explore](skills/google/migrate-to-rust/SKILL.md) |
 | **[`retrieving-developer-knowledge`](skills/google/retrieving-developer-knowledge/)** | Searches, retrieves, and synthesizes official Google developer documentation across Google Cloud, AI/Gemini, Android, Chrome, Web, Flutter, Go, Fir... | Google Ecosystem | [Explore](skills/google/retrieving-developer-knowledge/SKILL.md) |
+| **[`agent-platform-semantic-governance`](skills/google/agent-platform-semantic-governance/)** | Provisions, inspects, and manages Semantic Governance (SGP) on Agent Gateway in Gemini Enterprise Agent Platform through the agents-cli sgp extensi... | Google Ecosystem | [Explore](skills/google/agent-platform-semantic-governance/SKILL.md) |
 
 ---
 
