@@ -161,6 +161,16 @@
       "content_sha": "a238b16d0e25401a4ef6228b52d75da7dc0f502865895dbedfc215b16738a5d5",
       "commit_sha": "",
       "last_sync": "2026-12-21T07:00:13.017726+00:00"
+    },
+    "agent-platform-semantic-governance": {
+      "skill_name": "agent-platform-semantic-governance",
+      "category": "google",
+      "source_repo": "google/skills",
+      "source_path": "skills/cloud/agent-platform-semantic-governance",
+      "branch": "main",
+      "content_sha": "0d0139941599965f5812db9145d20a3ee8c50f89c4fdac56e96e19fa0eedfb93",
+      "commit_sha": "",
+      "last_sync": "2027-01-01T07:58:13.661457+00:00"
     }
   }
 }
